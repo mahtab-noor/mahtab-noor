@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Mahtab Noor 👋</h1>
-  <h3>Frontend Developer & Data Analytics Enthusiast | BS Computer Science (5th Semester)</h3>
-  <p>Building responsive web interfaces and interactive data dashboards from Lahore, Pakistan.</p>
+  <h3>Data Analyst | BSCS Undergraduate (Class of 2028)</h3>
+  <p>Turning raw datasets into actionable business insights and interactive dashboards from Lahore, Pakistan.</p>
 
   <p>
     <a href="mailto:mahtab.noor622@gmail.com">
@@ -13,41 +13,42 @@
 ---
 
 ### 🚀 About Me
-- 🎓 **5th Semester BSCS Student** at the University of Central Punjab (UCP), Lahore.
-- 💻 Focused on **Frontend Web Development** (HTML5, CSS3, JavaScript, responsive UI) and **Data Science / Visualization** (Python, Pandas, Plotly, Dash).
-- 🔍 **Currently Seeking:** Frontend Web Development or Data Analytics **Internships** (on-site in Lahore or remote).
+- 🎓 **BS Computer Science Undergraduate** at the University of Central Punjab (UCP), Lahore *(Expected Graduation: 2028)*.
+- 📊 Specializing in **Data Wrangling, Exploratory Data Analysis (EDA), and Dashboarding** with Python, SQL, Power BI, and IBM Cognos.
+- 💡 Built end-to-end analytics projects covering **recession sales trends** and **retail revenue performance**.
+- 🔍 Open to **Data Analyst / BI Internships** (Lahore or Remote).
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Data Analytics & BI Stack
 
-**Frontend & Web**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Data Analytics & Core CS**
+**Programming & Data Manipulation**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Data Visualization & Business Intelligence**
 ![Plotly & Dash](https://img.shields.io/badge/Plotly_&_Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![C++ / Data Structures](https://img.shields.io/badge/Data_Structures-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Matplotlib & Seaborn](https://img.shields.io/badge/Matplotlib_&_Seaborn-11557C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![IBM Cognos](https://img.shields.io/badge/IBM_Cognos_Analytics-054ADA?style=flat-square&logo=ibm&logoColor=white)
 
 **Tools & Version Control**
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-### 📌 Featured Projects
+### 📌 Featured Data Analytics Projects
 
-| Project | Focus Area | Tech Stack | Repository |
+| Project | Focus Area | Tools Used | Repository |
 | :--- | :--- | :--- | :--- |
-| **📊 Automobile Sales Dashboard** | Interactive dashboard analyzing recession impacts on vehicle sales | Python, Plotly, Dash, Pandas | [View Code](https://github.com/mahtab-noor/automobile-sales-dashboard) |
-| **✈️ Responsive Travel Agency Website** | Multi-page responsive travel & destination platform | HTML5, CSS3, JavaScript | [View Code](https://github.com/mahtab-noor/Travel-Agency--L1F24BSCS0835-) |
-| **📈 Retail Sales Analysis** | Exploratory data analysis and sales performance insights | Python, Pandas, Matplotlib | [View Code](https://github.com/mahtab-noor/Retail-sales-analysis) |
-| **🌐 Web Technologies Labs & Apps** | Frontend web engineering coursework and interactive UI builds | HTML, CSS, JavaScript | [View Code](https://github.com/mahtab-noor/Web-Technologies) |
-| **🧠 Data Science Final Project** | End-to-end data analysis and visualization capstone | Python, Data Analytics | [View Code](https://github.com/mahtab-noor/DS-Final-Project) |
-| **⚙️ Generic Data Structures** | Core algorithmic & data structure implementations | C++ / OOP | [View Code](https://github.com/mahtab-noor/Generic-data-structures) |
+| **📊 Automobile Sales Recession Dashboard** | Interactive dashboard analyzing how economic recessions impact vehicle sales across categories | Python, Plotly, Dash, Pandas | [View Code](https://github.com/mahtab-noor/automobile-sales-dashboard) |
+| **📈 Retail Sales Analysis** | Exploratory data analysis (EDA) uncovering revenue drivers, seasonal trends, and customer patterns | Python, Pandas, Matplotlib, Seaborn | [View Code](https://github.com/mahtab-noor/Retail-sales-analysis) |
+| **🧠 Data Science Final Project** | End-to-end data wrangling, statistical analysis, and insight visualization capstone | Python, Pandas, Data Visualization | [View Code](https://github.com/mahtab-noor/DS-Final-Project) |
+| **🐍 Python Data Science Project** | Data cleaning, transformation, and analytical modeling workflow | Python, NumPy, Pandas | [View Code](https://github.com/mahtab-noor/python-data-science-project) |
 
 ---
 
